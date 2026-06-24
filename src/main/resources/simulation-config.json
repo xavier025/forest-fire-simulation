@@ -1,0 +1,16 @@
+{
+  "width": 10,
+  "height": 10,
+  "spreadProbability": 0.5,
+  "maxSteps": 1000,
+  "initialFires": [
+    {
+      "x": 2,
+      "y": 3
+    },
+    {
+      "x": 5,
+      "y": 6
+    }
+  ]
+}
