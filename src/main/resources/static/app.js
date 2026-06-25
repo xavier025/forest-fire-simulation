@@ -37,14 +37,30 @@ function renderSteps(steps) {
 		
 
 		title.className = "step-title";
+		
+		let stepLabel;
+		let stepInfo;
+		
+		if (index === 0) {
+		    stepLabel = "État initial";
+			stepInfo = `${step.burningCellCount} foyer${step.burningCellCount > 1 ? "s" : ""}`;
+		}
+		else if (index === steps.length - 1 && step.burningCellCount === 0) {
+		    stepLabel = `Étape ${index}`;
+			stepInfo = "Extinction complète";
+		}
+		else {
+		    stepLabel = `Étape ${index}`;
+			stepInfo = `${step.burningCellCount} foyer${step.burningCellCount > 1 ? "s" : ""}`;
+		}
 
 		title.innerHTML =
 		    `
 		        <div class="step-number">
-		            Étape ${index}
+		            ${stepLabel}
 		        </div>
 		        <div class="step-count">
-		            ${step.burningCellCount} feu${step.burningCellCount > 1 ? "x" : ""}
+		            ${stepInfo}
 		        </div>
 		    `;
 

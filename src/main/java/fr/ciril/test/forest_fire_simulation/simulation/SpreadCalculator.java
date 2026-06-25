@@ -22,7 +22,7 @@ public class SpreadCalculator {
 		
 		CellState[][] nextGrid = new CellState[h][w];
 
-        // initialisation : on recopie tout
+        // initialisation : copie intégrale
         for (int y = 0; y < h; y++) {
             for (int x = 0; x < w; x++) {
                 nextGrid[y][x] = currentGrid.getCellState(x, y);
@@ -31,13 +31,13 @@ public class SpreadCalculator {
 
         Set<Position> nextBurning = new HashSet<>();
 
-        // on traite uniquement les cellules en feu actuelles
+        // tratiement des cellules en feu actuelles uniquement
         for (Position fire : currentGrid.getBurningCells()) {
 
             int x = fire.x();
             int y = fire.y();
 
-            // la cellule brûle → devient cendre
+            // la cellule en feu devient cendre
             nextGrid[y][x] = CellState.ASH;
 
             // propagation
