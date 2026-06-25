@@ -62,5 +62,9 @@ public class ForestGrid {
 	public int getBurningCellCount() {
 	    return burningCells.size();
 	}
+	
+	public CellState[][] getCellGrid() {
+	    return cellGrid;
+	}
 
 }

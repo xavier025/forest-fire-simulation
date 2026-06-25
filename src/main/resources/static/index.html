@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Forest Fire Simulation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header class="hero">
+        <h1>🌲🔥 Simulation d'un feu de forêt</h1>
+
+        <p class="subtitle">
+            Le feu se propage d'arbre en arbre avec une probabilité donnée à chaque étape.
+            Les arbres en feu deviennent ensuite des cendres et ne peuvent plus brûler.
+        </p>
+
+        <button id="runBtn">
+            Lancer la simulation
+        </button>
+
+		<div class="info-bar">
+        	<div class="legend">
+        	    <span><span class="legend-box forest"></span> Forêt</span>
+        	    <span><span class="legend-box burning"></span> En feu</span>
+        	    <span><span class="legend-box ash"></span> Cendres</span>
+       		</div>
+    	</div>
+
+        <div class="simulation-info">
+        	<span id="gridInfo"></span>
+        	<span id="probabilityInfo"></span>
+    	</div>
+        <div id="summary"></div>
+
+    </header>
+
+    <div id="stepsContainer"></div>
+
+	<script src="app.js"></script>
+
+</body>
+</html>

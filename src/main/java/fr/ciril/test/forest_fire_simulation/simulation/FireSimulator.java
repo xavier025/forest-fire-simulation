@@ -32,7 +32,7 @@ public class FireSimulator {
 			step++;
 		}
 	
-		return new SimulationResult(steps);
+		return new SimulationResult(steps, config.width(), config.height(), config.spreadProbability());
 	}
 
 }
